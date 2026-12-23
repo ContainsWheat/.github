@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <defs>
+    <radialGradient id="av-halo" cx="50%" cy="50%" r="64%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#E7A083" />
+      <stop offset="54%" stop-color="#D47E68" />
+      <stop offset="100%" stop-color="#B5564B" />
+    </radialGradient>
+    <pattern id="av-grid" width="46.545" height="46.545" patternUnits="userSpaceOnUse">
+      <path d="M 46.545 0 L 0 0 0 46.545" fill="none" stroke="rgba(116, 38, 28, 0.28)" stroke-width="1.35" />
+    </pattern>
+    <linearGradient id="av-beam-main" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0E3" stop-opacity="0.40" />
+      <stop offset="50%" stop-color="#FAD5C2" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#F2B9A4" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="av-beam-thin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7F0" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#FFE0CE" stop-opacity="0.14" />
+    </linearGradient>
+    <linearGradient id="av-beam-corner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2E6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFF2E6" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="av-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9653B" />
+      <stop offset="100%" stop-color="#B75A4F" />
+    </linearGradient>
+    <filter id="av-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+    <path id="av-kernel" d="M 0,-34 C 16,-18 18,12 0,34 C -18,12 -16,-18 0,-34 Z" />
+  </defs>
+
+  <!-- Locked BREAD PFP Stage -->
+  <rect width="512" height="512" fill="url(#av-halo)" />
+  <rect width="512" height="512" fill="url(#av-grid)" />
+  <polygon points="318,0 428,0 178,512 68,512" fill="url(#av-beam-main)" />
+  <polygon points="440,0 457,0 207,512 190,512" fill="url(#av-beam-thin)" />
+  <polygon points="62,0 104,0 -146,512 -188,512" fill="url(#av-beam-corner)" />
+
+  <!-- Editorial Cream Sheet with Hard Offset Shadow -->
+  <rect x="76" y="76" width="376" height="376" rx="22" fill="rgba(74, 24, 18, 0.36)" />
+  <rect x="62" y="62" width="376" height="376" rx="22" fill="#FCFBF5" stroke="#181311" stroke-width="10" />
+
+  <!-- Signature Terracotta + Cobalt Registration Dashes -->
+  <rect x="94" y="92" width="42" height="8.5" rx="1.5" fill="#B75A4F" />
+  <rect x="144" y="92" width="18" height="8.5" rx="1.5" fill="#2563EB" />
+
+  <!-- Subtle Corner Drafting Registration Crosshair -->
+  <g stroke="rgba(24, 19, 17, 0.24)" stroke-width="2.5" stroke-linecap="round">
+    <line x1="390" y1="400" x2="408" y2="400" />
+    <line x1="399" y1="391" x2="399" y2="409" />
+  </g>
+
+  <g transform="translate(250, 260) scale(1.0)">
+    <g transform="translate(6, 7)" opacity="0.13" fill="#181311">
+      <rect x="-5.5" y="-64" width="11" height="202" rx="5.5" />
+      <use href="#av-kernel" transform="translate(0, -104) scale(1.02)" />
+      <use href="#av-kernel" transform="translate(-44, -57) rotate(-40)" />
+      <use href="#av-kernel" transform="translate(44, -57) rotate(40)" />
+      <use href="#av-kernel" transform="translate(-49, 4) rotate(-43)" />
+      <use href="#av-kernel" transform="translate(49, 4) rotate(43)" />
+      <use href="#av-kernel" transform="translate(-46, 66) rotate(-45)" />
+      <use href="#av-kernel" transform="translate(46, 66) rotate(45)" />
+    </g>
+    <!-- Upward awns -->
+    <g stroke="#181311" stroke-width="5.5" stroke-linecap="round">
+      <line x1="0" y1="-136" x2="0" y2="-152" />
+      <line x1="-24" y1="-116" x2="-34" y2="-142" />
+      <line x1="24" y1="-116" x2="34" y2="-142" />
+    </g>
+
+    <!-- Central architectural stem -->
+    <line x1="0" y1="-78" x2="0" y2="138" stroke="#181311" stroke-width="11" stroke-linecap="round" />
+
+    <!-- Base drafting leaves -->
+    <path d="M 0,134 C -22,121 -48,118 -66,127 C -45,143 -20,143 0,134 Z"
+          fill="#181311" stroke="#181311" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 0,134 C 22,121 48,118 66,127 C 45,143 20,143 0,134 Z"
+          fill="#181311" stroke="#181311" stroke-width="3.5" stroke-linejoin="round" />
+
+    <!-- Paired terracotta wheat kernels -->
+    <g stroke="#181311" stroke-width="7.5" stroke-linejoin="round">
+      <use href="#av-kernel" transform="translate(-46, 66) rotate(-45)" fill="url(#av-glow)" />
+      <use href="#av-kernel" transform="translate(46, 66) rotate(45)" fill="url(#av-glow)" />
+      <use href="#av-kernel" transform="translate(-49, 4) rotate(-43)" fill="url(#av-glow)" />
+      <use href="#av-kernel" transform="translate(49, 4) rotate(43)" fill="url(#av-glow)" />
+      <use href="#av-kernel" transform="translate(-43, -57) rotate(-40)" fill="#E38A62" />
+      <use href="#av-kernel" transform="translate(43, -57) rotate(40)" fill="#E38A62" />
+      <use href="#av-kernel" transform="translate(0, -104) scale(1.04)" fill="#181311" />
+    </g>
+
+    <!-- Crown inner glint -->
+    <path d="M 0,-122 C 5,-114 5,-98 0,-88 C -5,-98 -5,-114 0,-122 Z" fill="#FCFBF5" />
+  </g>
+
+  <!-- Subtle Tactile Print Grain -->
+  <rect width="512" height="512" filter="url(#av-grain)" opacity="0.068" style="mix-blend-mode:multiply;pointer-events:none;" />
+</svg>

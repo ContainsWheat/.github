@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="512" height="512">
+  <defs>
+    <linearGradient id="ml-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0734B" />
+      <stop offset="100%" stop-color="#C45E4F" />
+    </linearGradient>
+    <path id="ml-kernel" d="M 0,-34 C 16,-18 18,12 0,34 C -18,12 -16,-18 0,-34 Z" />
+  </defs>
+
+  <g transform="translate(180, 188) scale(1.04)">
+    <!-- Upward awns -->
+    <g stroke="#181311" stroke-width="5.5" stroke-linecap="round">
+      <line x1="0" y1="-136" x2="0" y2="-152" />
+      <line x1="-24" y1="-116" x2="-34" y2="-142" />
+      <line x1="24" y1="-116" x2="34" y2="-142" />
+    </g>
+
+    <!-- Central architectural stem -->
+    <line x1="0" y1="-78" x2="0" y2="138" stroke="#181311" stroke-width="11" stroke-linecap="round" />
+
+    <!-- Base drafting leaves -->
+    <path d="M 0,134 C -22,121 -48,118 -66,127 C -45,143 -20,143 0,134 Z"
+          fill="#181311" stroke="#181311" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 0,134 C 22,121 48,118 66,127 C 45,143 20,143 0,134 Z"
+          fill="#181311" stroke="#181311" stroke-width="3.5" stroke-linejoin="round" />
+
+    <!-- Paired terracotta wheat kernels -->
+    <g stroke="#181311" stroke-width="7.5" stroke-linejoin="round">
+      <use href="#ml-kernel" transform="translate(-46, 66) rotate(-45)" fill="url(#ml-glow)" />
+      <use href="#ml-kernel" transform="translate(46, 66) rotate(45)" fill="url(#ml-glow)" />
+      <use href="#ml-kernel" transform="translate(-49, 4) rotate(-43)" fill="url(#ml-glow)" />
+      <use href="#ml-kernel" transform="translate(49, 4) rotate(43)" fill="url(#ml-glow)" />
+      <use href="#ml-kernel" transform="translate(-43, -57) rotate(-40)" fill="#E38A62" />
+      <use href="#ml-kernel" transform="translate(43, -57) rotate(40)" fill="#E38A62" />
+      <use href="#ml-kernel" transform="translate(0, -104) scale(1.04)" fill="#181311" />
+    </g>
+
+    <!-- Crown inner glint -->
+    <path d="M 0,-122 C 5,-114 5,-98 0,-88 C -5,-98 -5,-114 0,-122 Z" fill="#FCFBF5" />
+  </g>
+</svg>

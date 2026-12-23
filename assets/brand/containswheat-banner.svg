@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="2560" height="1280">
+  <defs>
+    <radialGradient id="bn-halo" cx="50%" cy="50%" r="68%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#E7A083" />
+      <stop offset="54%" stop-color="#D47E68" />
+      <stop offset="100%" stop-color="#B5564B" />
+    </radialGradient>
+    <pattern id="bn-grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="rgba(116, 38, 28, 0.27)" stroke-width="1.2" />
+    </pattern>
+    <linearGradient id="bn-beam-main" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0E3" stop-opacity="0.38" />
+      <stop offset="50%" stop-color="#FAD5C2" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#F2B9A4" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="bn-beam-thin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7F0" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#FFE0CE" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="bn-beam-corner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2E6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFF2E6" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="bn-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9653B" />
+      <stop offset="100%" stop-color="#B75A4F" />
+    </linearGradient>
+    <filter id="bn-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+    <path id="bn-kernel" d="M 0,-34 C 16,-18 18,12 0,34 C -18,12 -16,-18 0,-34 Z" />
+  </defs>
+
+  <!-- Outer Locked BREAD PFP Terracotta Stage -->
+  <rect width="1280" height="640" fill="url(#bn-halo)" />
+  <rect width="1280" height="640" fill="url(#bn-grid)" />
+  <polygon points="780,0 1035,0 715,640 460,640" fill="url(#bn-beam-main)" />
+  <polygon points="1064,0 1100,0 780,640 744,640" fill="url(#bn-beam-thin)" />
+  <polygon points="150,0 238,0 -82,640 -170,640" fill="url(#bn-beam-corner)" />
+
+  <!-- Outer Cream Sheet (Exact bread-graphics Frame + Hard Shadow) -->
+  <rect x="60" y="56" width="1174" height="542" rx="10" fill="rgba(74, 24, 18, 0.34)" />
+  <rect x="50" y="46" width="1174" height="542" rx="10" fill="#FCFBF5" stroke="#181311" stroke-width="3.5" />
+
+  <!-- Left Framed Emblem Plate (echoing 01 Drafting Wheat Plate) -->
+  <g transform="translate(94, 118)">
+    <rect x="8" y="8" width="332" height="332" rx="16" fill="rgba(24, 19, 17, 0.14)" />
+    <rect x="0" y="0" width="332" height="332" rx="16" fill="#FFFFFF" stroke="#181311" stroke-width="4.5" />
+    <!-- Top Terracotta + Cobalt Registration Dashes -->
+    <rect x="26" y="24" width="36" height="6.5" rx="1" fill="#B75A4F" />
+    <rect x="69" y="24" width="15" height="6.5" rx="1" fill="#2563EB" />
+    <!-- Bottom-right crosshair -->
+    <g stroke="rgba(24, 19, 17, 0.24)" stroke-width="2" stroke-linecap="round">
+      <line x1="288" y1="298" x2="304" y2="298" />
+      <line x1="296" y1="290" x2="296" y2="306" />
+    </g>
+
+  <g transform="translate(166, 174) scale(0.84)">
+    <g transform="translate(6, 7)" opacity="0.13" fill="#181311">
+      <rect x="-5.5" y="-64" width="11" height="202" rx="5.5" />
+      <use href="#bn-kernel" transform="translate(0, -104) scale(1.02)" />
+      <use href="#bn-kernel" transform="translate(-44, -57) rotate(-40)" />
+      <use href="#bn-kernel" transform="translate(44, -57) rotate(40)" />
+      <use href="#bn-kernel" transform="translate(-49, 4) rotate(-43)" />
+      <use href="#bn-kernel" transform="translate(49, 4) rotate(43)" />
+      <use href="#bn-kernel" transform="translate(-46, 66) rotate(-45)" />
+      <use href="#bn-kernel" transform="translate(46, 66) rotate(45)" />
+    </g>
+    <!-- Upward awns -->
+    <g stroke="#181311" stroke-width="5.5" stroke-linecap="round">
+      <line x1="0" y1="-136" x2="0" y2="-152" />
+      <line x1="-24" y1="-116" x2="-34" y2="-142" />
+      <line x1="24" y1="-116" x2="34" y2="-142" />
+    </g>
+
+    <!-- Central architectural stem -->
+    <line x1="0" y1="-78" x2="0" y2="138" stroke="#181311" stroke-width="11" stroke-linecap="round" />
+
+    <!-- Base drafting leaves -->
+    <path d="M 0,134 C -22,121 -48,118 -66,127 C -45,143 -20,143 0,134 Z"
+          fill="#181311" stroke="#181311" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 0,134 C 22,121 48,118 66,127 C 45,143 20,143 0,134 Z"
+          fill="#181311" stroke="#181311" stroke-width="3.5" stroke-linejoin="round" />
+
+    <!-- Paired terracotta wheat kernels -->
+    <g stroke="#181311" stroke-width="7.5" stroke-linejoin="round">
+      <use href="#bn-kernel" transform="translate(-46, 66) rotate(-45)" fill="url(#bn-glow)" />
+      <use href="#bn-kernel" transform="translate(46, 66) rotate(45)" fill="url(#bn-glow)" />
+      <use href="#bn-kernel" transform="translate(-49, 4) rotate(-43)" fill="url(#bn-glow)" />
+      <use href="#bn-kernel" transform="translate(49, 4) rotate(43)" fill="url(#bn-glow)" />
+      <use href="#bn-kernel" transform="translate(-43, -57) rotate(-40)" fill="#E38A62" />
+      <use href="#bn-kernel" transform="translate(43, -57) rotate(40)" fill="#E38A62" />
+      <use href="#bn-kernel" transform="translate(0, -104) scale(1.04)" fill="#181311" />
+    </g>
+
+    <!-- Crown inner glint -->
+    <path d="M 0,-122 C 5,-114 5,-98 0,-88 C -5,-98 -5,-114 0,-122 Z" fill="#FCFBF5" />
+  </g>
+  </g>
+
+  <!-- Right Editorial Typography Lockup -->
+  <g transform="translate(476, 166)">
+    <!-- Eyebrow Row -->
+    <rect x="0" y="0" width="34" height="5" fill="#B75A4F" />
+    <rect x="42" y="0" width="14" height="5" fill="#2563EB" />
+    <text x="70" y="7"
+          fill="#9C463B"
+          font-family="'JetBrainsMono Nerd Font', 'Adwaita Mono', monospace"
+          font-size="16" font-weight="800" letter-spacing="2.8">GITHUB ORGANIZATION</text>
+
+    <!-- Primary Wordmark -->
+    <text x="-3" y="96"
+          fill="#161110"
+          font-family="'Adwaita Sans', 'Noto Sans', sans-serif"
+          font-size="82" font-weight="900" letter-spacing="-2.8">ContainsWheat</text>
+
+    <!-- Crisp Subtitle with generous right margin -->
+    <text x="0" y="146"
+          fill="#5E4C47"
+          font-family="'Adwaita Sans', 'Noto Sans', sans-serif"
+          font-size="22.5" font-weight="500">Dev tools, engines &amp; side projects crafted by <tspan fill="#161110" font-weight="700">0xBreadguy</tspan>.</text>
+
+    <!-- Ink-Framed Spec Callout Pills (echoing bread-graphics legend strips) -->
+    <g transform="translate(0, 186)">
+      <!-- Pill 1 -->
+      <rect x="3.5" y="3.5" width="256" height="56" rx="4" fill="rgba(24, 19, 17, 0.13)" />
+      <rect x="0" y="0" width="256" height="56" rx="4" fill="#FFFFFF" stroke="#181311" stroke-width="2" />
+      <rect x="1" y="1" width="254" height="6" rx="1" fill="#B75A4F" />
+      <text x="18" y="29" fill="#161110" font-family="'JetBrainsMono Nerd Font', 'Adwaita Mono', monospace" font-size="13.5" font-weight="800">github.com/ContainsWheat</text>
+      <text x="18" y="47" fill="#6B5751" font-family="'JetBrainsMono Nerd Font', 'Adwaita Mono', monospace" font-size="11.5" font-weight="600">OPEN SOURCE LAB</text>
+
+      <!-- Pill 2 -->
+      <g transform="translate(274, 0)">
+        <rect x="3.5" y="3.5" width="214" height="56" rx="4" fill="rgba(24, 19, 17, 0.13)" />
+        <rect x="0" y="0" width="214" height="56" rx="4" fill="#FFFFFF" stroke="#181311" stroke-width="2" />
+        <rect x="1" y="1" width="212" height="6" rx="1" fill="#2563EB" />
+        <text x="18" y="29" fill="#161110" font-family="'JetBrainsMono Nerd Font', 'Adwaita Mono', monospace" font-size="13.5" font-weight="800">0xBreadguy</text>
+        <text x="18" y="47" fill="#6B5751" font-family="'JetBrainsMono Nerd Font', 'Adwaita Mono', monospace" font-size="11.5" font-weight="600">MAINTAINER · @bread_</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Single-Line Editorial Footer (Exact bread-graphics signature) -->
+  <line x1="94" y1="518" x2="1180" y2="518" stroke="rgba(24, 19, 17, 0.16)" stroke-width="2" />
+  <text x="94" y="553"
+        fill="#6B5751"
+        font-family="'JetBrainsMono Nerd Font', 'Adwaita Mono', monospace"
+        font-size="14.5" font-weight="600">DEV TOOLS · CLI · GRAPHICS · AGENT INFRASTRUCTURE</text>
+  <g transform="translate(1018, 539)">
+    <rect x="0" y="6" width="24" height="4.5" fill="#B75A4F" />
+    <text x="34" y="14"
+          fill="#181311"
+          font-family="'Adwaita Sans', 'Noto Sans', sans-serif"
+          font-size="16" font-weight="800" letter-spacing="1.6">BREAD.BUILD</text>
+  </g>
+
+  <!-- Subtle Tactile Print Grain -->
+  <rect width="1280" height="640" filter="url(#bn-grain)" opacity="0.072" style="mix-blend-mode:multiply;pointer-events:none;" />
+</svg>

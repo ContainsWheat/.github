@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <defs>
+    <linearGradient id="pl-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9653B" />
+      <stop offset="100%" stop-color="#B75A4F" />
+    </linearGradient>
+    <path id="pl-kernel" d="M 0,-34 C 16,-18 18,12 0,34 C -18,12 -16,-18 0,-34 Z" />
+  </defs>
+
+  <rect x="48" y="48" width="424" height="424" rx="34" fill="rgba(24, 19, 17, 0.22)" />
+  <rect x="32" y="32" width="424" height="424" rx="34" fill="#FCFBF5" stroke="#181311" stroke-width="12" />
+
+  <rect x="68" y="66" width="48" height="9.5" rx="1.5" fill="#B75A4F" />
+  <rect x="125" y="66" width="20" height="9.5" rx="1.5" fill="#2563EB" />
+
+  <g stroke="rgba(24, 19, 17, 0.24)" stroke-width="2.8" stroke-linecap="round">
+    <line x1="404" y1="414" x2="424" y2="414" />
+    <line x1="414" y1="404" x2="414" y2="424" />
+  </g>
+
+  <g transform="translate(244, 254) scale(1.12)">
+    <g transform="translate(6, 7)" opacity="0.13" fill="#181311">
+      <rect x="-5.5" y="-64" width="11" height="202" rx="5.5" />
+      <use href="#pl-kernel" transform="translate(0, -104) scale(1.02)" />
+      <use href="#pl-kernel" transform="translate(-44, -57) rotate(-40)" />
+      <use href="#pl-kernel" transform="translate(44, -57) rotate(40)" />
+      <use href="#pl-kernel" transform="translate(-49, 4) rotate(-43)" />
+      <use href="#pl-kernel" transform="translate(49, 4) rotate(43)" />
+      <use href="#pl-kernel" transform="translate(-46, 66) rotate(-45)" />
+      <use href="#pl-kernel" transform="translate(46, 66) rotate(45)" />
+    </g>
+    <!-- Upward awns -->
+    <g stroke="#181311" stroke-width="5.5" stroke-linecap="round">
+      <line x1="0" y1="-136" x2="0" y2="-152" />
+      <line x1="-24" y1="-116" x2="-34" y2="-142" />
+      <line x1="24" y1="-116" x2="34" y2="-142" />
+    </g>
+
+    <!-- Central architectural stem -->
+    <line x1="0" y1="-78" x2="0" y2="138" stroke="#181311" stroke-width="11" stroke-linecap="round" />
+
+    <!-- Base drafting leaves -->
+    <path d="M 0,134 C -22,121 -48,118 -66,127 C -45,143 -20,143 0,134 Z"
+          fill="#181311" stroke="#181311" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 0,134 C 22,121 48,118 66,127 C 45,143 20,143 0,134 Z"
+          fill="#181311" stroke="#181311" stroke-width="3.5" stroke-linejoin="round" />
+
+    <!-- Paired terracotta wheat kernels -->
+    <g stroke="#181311" stroke-width="7.5" stroke-linejoin="round">
+      <use href="#pl-kernel" transform="translate(-46, 66) rotate(-45)" fill="url(#pl-glow)" />
+      <use href="#pl-kernel" transform="translate(46, 66) rotate(45)" fill="url(#pl-glow)" />
+      <use href="#pl-kernel" transform="translate(-49, 4) rotate(-43)" fill="url(#pl-glow)" />
+      <use href="#pl-kernel" transform="translate(49, 4) rotate(43)" fill="url(#pl-glow)" />
+      <use href="#pl-kernel" transform="translate(-43, -57) rotate(-40)" fill="#E38A62" />
+      <use href="#pl-kernel" transform="translate(43, -57) rotate(40)" fill="#E38A62" />
+      <use href="#pl-kernel" transform="translate(0, -104) scale(1.04)" fill="#181311" />
+    </g>
+
+    <!-- Crown inner glint -->
+    <path d="M 0,-122 C 5,-114 5,-98 0,-88 C -5,-98 -5,-114 0,-122 Z" fill="#FCFBF5" />
+  </g>
+</svg>
